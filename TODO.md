@@ -1,0 +1,7 @@
+# Deliverables
+
+- [x] Working ChemicalJS integration connecting the Svelte browser client to a Node.js proxy backend, using pnpm and a pinned lockfile. ChemicalJS 3.3.0 source/API inspection and real production Wisp handshake passed; package repair is reproducibly checked in.
+- [x] URL/search launcher and browser controls for back, forward, reload and returning home, with responsive desktop/mobile interface and useful readiness/loading feedback. Source review found no remaining integration blocker; Svelte diagnostics report zero errors and warnings.
+- [x] Locally stored bookmarks, recent visits, search preferences and data-clearing controls, without claiming the proxy guarantees privacy or universal site compatibility. Storage/URL tests and duplicate-data regression coverage passed.
+- [x] Portable project source documenting `pnpm install`, development, production build/start, service-worker HTTPS/localhost requirements, and WebSocket hosting requirements. Includes root README, server README, env example, Dockerfile, full AGPL license and dependency notices.
+- [x] Tested build and relevant Node.js/HTTP checks, packaged as a ZIP without dependencies, secrets, generated caches or Git metadata. All 14 unit tests, production build, local HTTP asset checks, Wisp protocol handshake and bounded shutdown passed. Full browser/third-party website and Docker testing are explicitly not claimed.
